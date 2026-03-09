@@ -28,7 +28,7 @@
 
 ###
 
-<p align="left">👋 Olá, eu sou Gustavo Zimmrer<br><br>💻 Desenvolvedor Back-end<br>📍 Campinas/SP<br>🎯 Foco em Java<br><br>—<br><br>
+<p align="left">👋 Olá, eu sou Gustavo Zimmer<br><br>💻 Desenvolvedor Back-end<br>📍 Campinas/SP<br>🎯 Foco em Java<br><br>—<br><br>
 ### 🚀 Sobre mim<br>- 🎓 Formação: Cursando Ciência da Computação na Unimetrocamp e Técnico em Desenvolvimento de Sistemas no Senai Roberto Mange<br>- 💼 Atualmente: Trabalhando como Digital Solution apprentice na Bosch Brasil<br>- 🌱 Aprendendo: Java, python<br><br>—<br><br>
 ### 📫 Como me encontrar<br>- LinkedIn: https://br.linkedin.com/in/gustavo-zimmer<br>- Email: gustavomzimmer@gmail.com</p>
 
